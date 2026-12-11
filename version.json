@@ -1,4 +1,4 @@
 {
-  "version": 33,
-  "notes": "Proteção de tela corrigida no monitor vertical: o vídeo agora ocupa a tela inteira na posição certa (antes saía deitado e esticado em meia tela)."
+  "version": 34,
+  "notes": "Tabela Snellen: novas letras B, G, H, S, V e X (agora 18 letras sorteadas)."
 }
